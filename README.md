@@ -1,0 +1,2 @@
+# corning-code
+website=front
