@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Inquiry Received | CorningCode</title>
+
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/portfolio.css">
+
+  <style>
+    .thank-you {
+      min-height: 65vh;
+      display: grid;
+      place-items: center;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .thank-you-card {
+      max-width: 650px;
+      padding: clamp(30px, 6vw, 55px);
+      border: 1px solid var(--portfolio-border);
+      border-radius: 22px;
+      background: var(--portfolio-surface);
+    }
+
+    .success-icon {
+      display: grid;
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 25px;
+      place-items: center;
+      border: 1px solid rgba(85,214,255,.3);
+      border-radius: 50%;
+      color: var(--portfolio-cyan);
+      background: rgba(85,214,255,.1);
+      font-size: 2rem;
+    }
+
+    .thank-you-card h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      letter-spacing: -.05em;
+    }
+
+    .thank-you-card p {
+      color: var(--portfolio-muted);
+      line-height: 1.8;
+    }
+
+    .thank-you-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">
+        <span class="brand-mark">C</span>
+        <span>Corning<span class="brand-accent">Code</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/work.html">Our Work</a>
+        <a href="/templates.html">Templates</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="thank-you">
+    <section class="thank-you-card">
+      <div class="success-icon">✓</div>
+
+      <span class="eyebrow">Message received</span>
+
+      <h1>Thanks for reaching out!</h1>
+
+      <p>
+        Your project inquiry has been submitted. We appreciate you
+        considering CorningCode and look forward to learning more
+        about what you're building.
+      </p>
+
+      <p>
+        We'll review the information you provided and follow up
+        using the contact details you submitted.
+      </p>
+
+      <div class="thank-you-actions">
+        <a href="/" class="btn btn-primary">Back to Home</a>
+        <a href="/work.html" class="btn btn-secondary">Explore Our Work</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">C</span>
+        <span>Corning<span class="brand-accent">Code</span></span>
+      </a>
+
+      <p class="copyright">
+        © <span data-current-year></span> CorningCode.
+        All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
+

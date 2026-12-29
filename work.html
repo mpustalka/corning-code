@@ -1,0 +1,1409 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore CorningCode's portfolio of custom software, websites, applications, marketplaces, gaming platforms, and digital products."
+    />
+    <meta name="theme-color" content="#080d19" />
+    <title>Our Work & Portfolio | CorningCode</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/portfolio.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand">
+          <span class="brand-mark">&lt;/&gt;</span>
+          <span>Corning<span class="brand-accent">Code</span></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          data-menu-toggle
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" data-navigation>
+          <a href="/#services">Services</a>
+          <a href="/work.html">Our Work</a>
+          <a href="/pricing.html">Pricing</a>
+          <a href="/templates.html">Templates & Software</a>
+          <a href="/#about">About</a>
+          <a href="/#contact" class="nav-cta">Let's Talk</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="inner-hero">
+        <div class="container">
+          <span class="eyebrow">THE CORNINGCODE PORTFOLIO</span>
+          <h1>
+            Ideas we've turned into <span class="gradient-text">reality.</span>
+          </h1>
+          <p>
+            From custom business applications and healthcare platforms to
+            marketplaces, games, websites, and developer tools, explore the
+            range of projects we've built.
+          </p>
+
+          <div class="portfolio-count">
+            <span>Custom platforms</span>
+            <span>Web applications</span>
+            <span>Digital products</span>
+            <span>Interactive experiences</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio-browser section">
+        <div class="container">
+          <div class="portfolio-toolbar">
+            <div>
+              <span class="eyebrow">EXPLORE OUR WORK</span>
+              <h2>Project portfolio</h2>
+            </div>
+
+            <div class="portfolio-search">
+              <input
+                type="search"
+                id="project-search"
+                placeholder="Search projects..."
+                aria-label="Search projects"
+              />
+            </div>
+          </div>
+
+          <div class="portfolio-filters" id="portfolio-filters">
+            <button class="filter-button active" data-filter="all">
+              All Projects
+            </button>
+            <button class="filter-button" data-filter="business-software">
+              Business Software
+            </button>
+            <button class="filter-button" data-filter="healthcare">
+              Healthcare
+            </button>
+            <button class="filter-button" data-filter="fintech">
+              Fintech & Crypto
+            </button>
+            <button class="filter-button" data-filter="marketplaces">
+              Marketplaces
+            </button>
+            <button class="filter-button" data-filter="websites">
+              Websites & Templates
+            </button>
+            <button class="filter-button" data-filter="developer-tools">
+              Developer Tools
+            </button>
+            <button class="filter-button" data-filter="gaming">Gaming</button>
+            <button class="filter-button" data-filter="wordpress">
+              WordPress & Shopify
+            </button>
+          </div>
+
+          <p
+            class="portfolio-results"
+            id="portfolio-results"
+            aria-live="polite"
+          ></p>
+          <!-- Individual project detail view -->
+          <section id="project-detail" class="project-detail" hidden></section>
+
+          <div class="portfolio-grid" id="portfolio-grid">
+            <!-- BUSINESS SOFTWARE -->
+
+            <article
+              class="portfolio-item featured"
+              data-category="business-software"
+              data-title="Game Shoppe Pokémon Inventory Management"
+            >
+              <div class="portfolio-art art-business">
+                <span class="art-icon">▦</span>
+                <span class="art-label">CUSTOM BUSINESS PLATFORM</span>
+                <strong>GAME SHOPPE</strong>
+                <small>COLLECT · ORGANIZE · MANAGE</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Custom Application</span>
+                  <span>Public Demo</span>
+                </div>
+                <h3>Game Shoppe</h3>
+                <p>
+                  Pokémon collection and business management platform with
+                  virtual binders, inventory tracking, ROI tools, market
+                  pricing, analytics, imports, employee tools, and business
+                  management.
+                </p>
+                <div class="project-tags">
+                  <span>React</span><span>Supabase</span><span>Inventory</span
+                  ><span>Analytics</span>
+                </div>
+                <a
+                  href="https://game-shopp.netlify.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                  >View live platform →</a
+                >
+              </div>
+            </article>
+
+            <!-- HEALTHCARE -->
+
+            <article
+              class="portfolio-item"
+              id="healthcare"
+              data-category="healthcare"
+              data-title="Telehealth Platform EMR E-Prescribing"
+            >
+              <div class="portfolio-art art-health">
+                <span class="art-icon">✚</span>
+                <span class="art-label">HEALTHCARE TECHNOLOGY</span>
+                <strong>TELEHEALTH</strong>
+                <small>CONNECTED CARE SYSTEMS</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Healthcare Software</span>
+                  <span>Private Project</span>
+                </div>
+                <h3>Telehealth Platform</h3>
+                <p>
+                  Telehealth application with electronic medical record
+                  functionality and e-prescribing integration.
+                </p>
+                <div class="project-tags">
+                  <span>Telehealth</span><span>EMR</span
+                  ><span>Integrations</span>
+                </div>
+                <span class="project-availability"
+                  >Private work · Details available upon request</span
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="healthcare"
+              data-title="Modernized Electronic Medical Records System EMR"
+            >
+              <div class="portfolio-art art-health">
+                <span class="art-icon">▤</span>
+                <span class="art-label">MEDICAL SOFTWARE</span>
+                <strong>MODERN EMR</strong>
+                <small>MEDICAL RECORD MANAGEMENT</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Healthcare Software</span>
+                  <span>Private Project</span>
+                </div>
+                <h3>Modernized EMR System</h3>
+                <p>
+                  Development of a complete modernized electronic medical
+                  records system designed to support healthcare workflows.
+                </p>
+                <div class="project-tags">
+                  <span>EMR</span><span>Healthcare</span
+                  ><span>Custom Software</span>
+                </div>
+                <span class="project-availability"
+                  >Private work · Details available upon request</span
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="healthcare"
+              data-title="State Government Healthcare EMR Contract"
+            >
+              <div class="portfolio-art art-enterprise">
+                <span class="art-icon">▣</span>
+                <span class="art-label">PUBLIC SECTOR</span>
+                <strong>STATE CONTRACT</strong>
+                <small>ENTERPRISE DEVELOPMENT</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Government</span>
+                  <span>Contract Work</span>
+                </div>
+                <h3>State EMR Development Contract</h3>
+                <p>
+                  Contracted development work involving an updated electronic
+                  medical records system. Client and contract details are not
+                  publicly disclosed here.
+                </p>
+                <div class="project-tags">
+                  <span>Government</span><span>Healthcare</span><span>EMR</span>
+                </div>
+                <span class="project-availability">Private contract work</span>
+              </div>
+            </article>
+
+            <!-- FINTECH & CRYPTO -->
+
+            <article
+              class="portfolio-item"
+              id="fintech"
+              data-category="fintech"
+              data-title="Bitcoin Peer to Peer Exchange"
+            >
+              <div class="portfolio-art art-crypto">
+                <span class="art-icon">₿</span>
+                <span class="art-label">FINANCIAL TECHNOLOGY</span>
+                <strong>BITCOIN P2P</strong>
+                <small>PEER-TO-PEER EXCHANGE</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Fintech</span>
+                  <span>Custom Platform</span>
+                </div>
+                <h3>Bitcoin Peer-to-Peer Exchange</h3>
+                <p>
+                  Peer-to-peer Bitcoin exchange platform allowing users to
+                  select how they want to sell and receive payments.
+                </p>
+                <div class="project-tags">
+                  <span>Bitcoin</span><span>Exchange</span><span>Payments</span>
+                </div>
+                <span class="project-availability"
+                  >Custom project · Demo not listed</span
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="fintech"
+              data-title="Cryptocurrency Exchange Multi Currency Swap"
+            >
+              <div class="portfolio-art art-crypto">
+                <span class="art-icon">⇄</span>
+                <span class="art-label">CRYPTOCURRENCY</span>
+                <strong>CRYPTO EXCHANGE</strong>
+                <small>MULTI-CURRENCY SWAPS</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Exchange Platform</span>
+                  <span>Custom Software</span>
+                </div>
+                <h3>Multi-Currency Crypto Exchange</h3>
+                <p>
+                  Cryptocurrency exchange application supporting currency swaps
+                  using exchange rates, designed to work without requiring a
+                  traditional user sign-up.
+                </p>
+                <div class="project-tags">
+                  <span>Ruby</span><span>JavaScript</span><span>Exchange</span>
+                </div>
+                <span class="project-availability"
+                  >Custom project · Demo not listed</span
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="fintech"
+              data-title="Dogecoin Faucet Miner Website"
+            >
+              <div class="portfolio-art art-crypto">
+                <span class="art-icon">Ð</span>
+                <span class="art-label">CRYPTO PROJECT</span>
+                <strong>DOGECOIN</strong>
+                <small>FAUCET & MINER WEBSITE</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Cryptocurrency</span>
+                  <span>Custom Website</span>
+                </div>
+                <h3>Dogecoin Faucet & Miner</h3>
+                <p>
+                  Cryptocurrency faucet and mining-style website built around
+                  Dogecoin.
+                </p>
+                <div class="project-tags">
+                  <span>Node.js</span><span>JavaScript</span><span>Crypto</span>
+                </div>
+                <span class="project-availability"
+                  >Custom project · Demo not listed</span
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="fintech"
+              data-title="Stablecoin Development"
+            >
+              <div class="portfolio-art art-crypto">
+                <span class="art-icon">◎</span>
+                <span class="art-label">BLOCKCHAIN DEVELOPMENT</span>
+                <strong>STABLECOIN</strong>
+                <small>DIGITAL CURRENCY DEVELOPMENT</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Blockchain</span>
+                  <span>Custom Development</span>
+                </div>
+                <h3>Stablecoin Development</h3>
+                <p>
+                  Custom stablecoin development work as part of broader
+                  cryptocurrency and financial technology projects.
+                </p>
+                <div class="project-tags">
+                  <span>Blockchain</span><span>Cryptocurrency</span>
+                </div>
+                <span class="project-availability"
+                  >Project details available upon request</span
+                >
+              </div>
+            </article>
+
+            <!-- MARKETPLACES -->
+
+            <article
+              class="portfolio-item"
+              id="marketplaces"
+              data-category="marketplaces"
+              data-title="Digital Marketplace Vendor Marketplace"
+            >
+              <div class="portfolio-art art-market">
+                <span class="art-icon">◇</span>
+                <span class="art-label">MULTI-VENDOR COMMERCE</span>
+                <strong>VENDOR MARKETPLACE</strong>
+                <small>SELL · DISCOVER · CONNECT</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Marketplace</span>
+                  <span>Source Available</span>
+                </div>
+                <h3>Vendor Marketplace</h3>
+                <p>
+                  Complete marketplace website template designed to support
+                  vendors and buyers in one online platform.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>JavaScript</span
+                  ><span>Marketplace</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Explore digital products →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="marketplaces"
+              data-title="Digital Marketplace PHP User Selling Platform"
+            >
+              <div class="portfolio-art art-market">
+                <span class="art-icon">▧</span>
+                <span class="art-label">DIGITAL COMMERCE</span>
+                <strong>SELLER MARKETPLACE</strong>
+                <small>USER-POWERED MARKETPLACE</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Marketplace</span>
+                  <span>Source Available</span>
+                </div>
+                <h3>Digital Marketplace Platform</h3>
+                <p>
+                  Marketplace website where users can create listings and sell
+                  products or services.
+                </p>
+                <div class="project-tags">
+                  <span>PHP</span><span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="marketplaces"
+              data-title="Airbnb Vacation Rental Multi Property Booking"
+            >
+              <div class="portfolio-art art-booking">
+                <span class="art-icon">⌂</span>
+                <span class="art-label">TRAVEL & HOSPITALITY</span>
+                <strong>PROPERTY BOOKING</strong>
+                <small>MULTI-LOCATION RENTALS</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Booking Platform</span>
+                  <span>Exclusive</span>
+                </div>
+                <h3>Multi-Property Booking Platform</h3>
+                <p>
+                  WordPress-based multi-property and multi-location booking
+                  platform with integrations designed for services such as
+                  Airbnb, VRBO, and Expedia.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>Booking</span
+                  ><span>Integrations</span>
+                </div>
+                <span class="project-availability"
+                  >Exclusive project · Not available for download</span
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="marketplaces"
+              data-title="Local Delivery Website Application"
+            >
+              <div class="portfolio-art art-booking">
+                <span class="art-icon">⌁</span>
+                <span class="art-label">LOCAL COMMERCE</span>
+                <strong>DELIVERY PLATFORM</strong>
+                <small>LOCAL ORDERING & DELIVERY</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Website & App</span>
+                  <span>Source Available</span>
+                </div>
+                <h3>Local Delivery Platform</h3>
+                <p>
+                  Delivery website and application concept adaptable to food,
+                  retail, and other local delivery services.
+                </p>
+                <div class="project-tags">
+                  <span>Web App</span><span>Delivery</span><span>Ordering</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="marketplaces"
+              data-title="Scooter Rental Location Search App"
+            >
+              <div class="portfolio-art art-booking">
+                <span class="art-icon">⌖</span>
+                <span class="art-label">LOCATION-BASED APPLICATION</span>
+                <strong>SCOOTER RENTAL</strong>
+                <small>FIND · LOCATE · RENT</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Mobile-Friendly App</span>
+                  <span>Source Available</span>
+                </div>
+                <h3>Scooter Rental App</h3>
+                <p>
+                  Location-based scooter discovery application designed to help
+                  users find available rentals.
+                </p>
+                <div class="project-tags">
+                  <span>TypeScript</span><span>JavaScript</span
+                  ><span>Location</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <!-- WEBSITES AND TEMPLATES -->
+
+            <article
+              class="portfolio-item"
+              id="websites"
+              data-category="websites"
+              data-title="Tech Consulting Business Website Template"
+            >
+              <div class="portfolio-art art-website">
+                <span class="art-icon">⌘</span>
+                <span class="art-label">BUSINESS WEBSITE</span>
+                <strong>TECH CONSULTING</strong>
+                <small>PROFESSIONAL WEB DESIGN</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Website Template</span><span>Source Available</span>
+                </div>
+                <h3>Tech Consulting Website</h3>
+                <p>
+                  Professional website template for technology consultants and
+                  IT service providers.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >View in digital store →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="websites"
+              data-title="Law Firm Legal Website Template"
+            >
+              <div class="portfolio-art art-website">
+                <span class="art-icon">§</span>
+                <span class="art-label">PROFESSIONAL SERVICES</span>
+                <strong>LAW FIRM</strong>
+                <small>LEGAL WEBSITE TEMPLATE</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Website Template</span><span>Source Available</span>
+                </div>
+                <h3>Law Firm Website</h3>
+                <p>
+                  Professional website template designed for law firms and legal
+                  service providers.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >View in digital store →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="websites"
+              data-title="Accounting Business Website Template"
+            >
+              <div class="portfolio-art art-website">
+                <span class="art-icon">∑</span>
+                <span class="art-label">BUSINESS SERVICES</span>
+                <strong>ACCOUNTING</strong>
+                <small>FINANCIAL SERVICES WEBSITE</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Website Template</span><span>Source Available</span>
+                </div>
+                <h3>Accounting Website</h3>
+                <p>
+                  Business website template for accounting, bookkeeping, and
+                  financial services.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >View in digital store →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="websites"
+              data-title="Fireworks Business Website Template"
+            >
+              <div class="portfolio-art art-website">
+                <span class="art-icon">✧</span>
+                <span class="art-label">RETAIL WEBSITE</span>
+                <strong>FIREWORKS</strong>
+                <small>RETAIL BUSINESS DESIGN</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Website Template</span><span>Source Available</span>
+                </div>
+                <h3>Fireworks Business Website</h3>
+                <p>
+                  Website template created for a fireworks retailer or seasonal
+                  fireworks business.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >View in digital store →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="websites"
+              data-title="Hair Stylist Website Scheduling Integration"
+            >
+              <div class="portfolio-art art-website">
+                <span class="art-icon">✂</span>
+                <span class="art-label">BEAUTY & WELLNESS</span>
+                <strong>HAIR STYLIST</strong>
+                <small>APPOINTMENT SCHEDULING</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Website Template</span
+                  ><span>Scheduling Integration</span>
+                </div>
+                <h3>Hair Stylist Website</h3>
+                <p>
+                  Website for independent stylists and salons with appointment
+                  scheduling integration.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>Scheduling</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >View in digital store →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="websites"
+              data-title="Coffee Shop Website Template"
+            >
+              <div class="portfolio-art art-website">
+                <span class="art-icon">☕</span>
+                <span class="art-label">HOSPITALITY</span>
+                <strong>COFFEE SHOP</strong>
+                <small>CAFE WEBSITE TEMPLATE</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Website Template</span><span>Source Available</span>
+                </div>
+                <h3>Coffee Shop Website</h3>
+                <p>
+                  Modern website template designed for coffee shops, cafes, and
+                  local food businesses.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >View in digital store →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="websites"
+              data-title="Portfolio Website Template"
+            >
+              <div class="portfolio-art art-website">
+                <span class="art-icon">▤</span>
+                <span class="art-label">PERSONAL BRANDING</span>
+                <strong>PORTFOLIO</strong>
+                <small>CREATIVE PROFESSIONALS</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Website Template</span><span>Source Available</span>
+                </div>
+                <h3>Portfolio Website Template</h3>
+                <p>
+                  Reusable portfolio website template for developers, designers,
+                  and professionals.
+                </p>
+                <div class="project-tags">
+                  <span>TypeScript</span><span>HTML</span
+                  ><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >View in digital store →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="websites"
+              data-title="Art Gallery Website Payment Marketplace"
+            >
+              <div class="portfolio-art art-gallery">
+                <span class="art-icon">▧</span>
+                <span class="art-label">CREATIVE COMMERCE</span>
+                <strong>ART GALLERY</strong>
+                <small>ARTWORK & MARKETPLACE</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Custom Website</span><span>Source Available</span>
+                </div>
+                <h3>Art Gallery & Marketplace</h3>
+                <p>
+                  React-based art gallery website with payment functionality and
+                  marketplace features.
+                </p>
+                <div class="project-tags">
+                  <span>React</span><span>TypeScript</span><span>Payments</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="websites"
+              data-title="Netflix Clone Movie Streaming Website"
+            >
+              <div class="portfolio-art art-streaming">
+                <span class="art-icon">▶</span>
+                <span class="art-label">ENTERTAINMENT</span>
+                <strong>STREAMING WEBSITE</strong>
+                <small>MOVIE DISCOVERY EXPERIENCE</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Web Application</span><span>Custom Project</span>
+                </div>
+                <h3>Streaming Website / Netflix Clone</h3>
+                <p>
+                  Movie discovery and viewing website inspired by modern
+                  streaming interfaces.
+                </p>
+                <div class="project-tags">
+                  <span>Web Development</span><span>Streaming UI</span>
+                </div>
+                <span class="project-availability"
+                  >Project details available upon request</span
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="websites"
+              data-title="E Commerce Website Collection 12 Projects"
+            >
+              <div class="portfolio-art art-market">
+                <span class="art-icon">🛒</span>
+                <span class="art-label">ONLINE COMMERCE</span>
+                <strong>E-COMMERCE</strong>
+                <small>ONLINE STORES & RETAIL</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Multiple Projects</span><span>12 Websites</span>
+                </div>
+                <h3>E-Commerce Websites</h3>
+                <p>
+                  A collection of 12 e-commerce website projects built for
+                  online retail and product sales.
+                </p>
+                <div class="project-tags">
+                  <span>E-Commerce</span><span>Online Stores</span>
+                </div>
+                <a href="/#contact" class="text-link"
+                  >Ask about e-commerce development →</a
+                >
+              </div>
+            </article>
+
+            <!-- DEVELOPER TOOLS -->
+
+            <article
+              class="portfolio-item"
+              id="developer-tools"
+              data-category="developer-tools"
+              data-title="Website Landing Page Builder Drag and Drop"
+            >
+              <div class="portfolio-art art-tools">
+                <span class="art-icon">▧</span>
+                <span class="art-label">NO-CODE DEVELOPMENT</span>
+                <strong>LANDING PAGE BUILDER</strong>
+                <small>DRAG · DROP · PUBLISH</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Developer Tool</span><span>Source Available</span>
+                </div>
+                <h3>Landing Page Builder</h3>
+                <p>
+                  Standalone drag-and-drop landing page builder for creating web
+                  pages visually.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="developer-tools"
+              data-title="Multipurpose Drag and Drop Website Builder"
+            >
+              <div class="portfolio-art art-tools">
+                <span class="art-icon">⚙</span>
+                <span class="art-label">VISUAL DEVELOPMENT</span>
+                <strong>WEBSITE BUILDER</strong>
+                <small>BUILD WITHOUT STARTING OVER</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Developer Tool</span><span>Standalone</span>
+                </div>
+                <h3>Multipurpose Website Builder</h3>
+                <p>
+                  Standalone drag-and-drop website builder designed to run
+                  locally.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="developer-tools"
+              data-title="Multi Step Form Builder"
+            >
+              <div class="portfolio-art art-tools">
+                <span class="art-icon">☷</span>
+                <span class="art-label">FORM DEVELOPMENT</span>
+                <strong>FORM BUILDER</strong>
+                <small>MULTI-STEP FORMS</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Developer Tool</span><span>Source Available</span>
+                </div>
+                <h3>Multi-Step Form Builder</h3>
+                <p>
+                  Local HTML and JavaScript tool for creating multi-step forms.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="developer-tools"
+              data-title="Social Media Username Search Tool"
+            >
+              <div class="portfolio-art art-tools">
+                <span class="art-icon">⌕</span>
+                <span class="art-label">SEARCH TOOL</span>
+                <strong>USERNAME SEARCH</strong>
+                <small>SOCIAL PLATFORM DISCOVERY</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Custom Utility</span><span>Custom Project</span>
+                </div>
+                <h3>Social Media Username Search</h3>
+                <p>
+                  Search utility designed to find matching usernames across
+                  multiple social media platforms.
+                </p>
+                <div class="project-tags">
+                  <span>Search</span><span>Automation</span>
+                </div>
+                <span class="project-availability"
+                  >Project details available upon request</span
+                >
+              </div>
+            </article>
+
+            <!-- GAMING -->
+
+            <article
+              class="portfolio-item featured"
+              id="gaming"
+              data-category="gaming"
+              data-title="Pokemon Casino Custom Games Bingo Slots Roulette"
+            >
+              <div class="portfolio-art art-casino">
+                <span class="art-icon">♠</span>
+                <span class="art-label">CUSTOM GAMING PLATFORM</span>
+                <strong>POKÉMON CASINO</strong>
+                <small>SLOTS · BINGO · ROULETTE</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Gaming Platform</span><span>Public Demo</span>
+                </div>
+                <h3>Pokémon Casino</h3>
+                <p>
+                  Custom-built Pokémon-themed gaming platform featuring
+                  multiplayer bingo, Snorlax Spins, Rapidash Roulette, and other
+                  interactive games. The commercial version includes player
+                  tiers, chat, account management, internal coins, and prize
+                  exchange features.
+                </p>
+                <div class="project-tags">
+                  <span>Node.js</span><span>JavaScript</span><span>Gaming</span>
+                </div>
+                <a
+                  href="https://pokecasino.netlify.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                  >Explore public demo →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="gaming"
+              data-title="Standalone Slot Machine Components"
+            >
+              <div class="portfolio-art art-casino">
+                <span class="art-icon">🎰</span>
+                <span class="art-label">GAME COMPONENTS</span>
+                <strong>SLOT MACHINES</strong>
+                <small>REUSABLE GAME COMPONENTS</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Standalone Games</span><span>Source Available</span>
+                </div>
+                <h3>Standalone Slot Machine Components</h3>
+                <p>
+                  Reusable slot machine game components built independently from
+                  the main casino platform.
+                </p>
+                <div class="project-tags">
+                  <span>Node.js</span><span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="gaming"
+              data-title="Lucky Hit Slots Game"
+            >
+              <div class="portfolio-art art-casino">
+                <span class="art-icon">✦</span>
+                <span class="art-label">SLOT GAME</span>
+                <strong>LUCKY HIT</strong>
+                <small>STANDALONE GAME</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Standalone Game</span><span>Custom Project</span>
+                </div>
+                <h3>Lucky Hit Slots</h3>
+                <p>
+                  Standalone slot game with its own visual identity and
+                  gameplay.
+                </p>
+                <div class="project-tags">
+                  <span>Game Development</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="gaming"
+              data-title="Pokemon Slots Tap to Stop Game"
+            >
+              <div class="portfolio-art art-casino">
+                <span class="art-icon">★</span>
+                <span class="art-label">POKÉMON GAME</span>
+                <strong>POKÉ SLOTS</strong>
+                <small>TAP-TO-STOP GAMEPLAY</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Standalone Game</span><span>Custom Project</span>
+                </div>
+                <h3>Pokémon Slots</h3>
+                <p>
+                  Pokémon-themed slot game, including a mobile-friendly
+                  tap-to-stop interaction.
+                </p>
+                <div class="project-tags">
+                  <span>Gaming</span><span>Mobile Interaction</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="gaming"
+              data-title="Bustabit Crash Game Admin Panel"
+            >
+              <div class="portfolio-art art-casino">
+                <span class="art-icon">↗</span>
+                <span class="art-label">INTERACTIVE GAME</span>
+                <strong>CRASH GAME</strong>
+                <small>GAMEPLAY & ADMIN PANEL</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Standalone Game</span><span>Source Available</span>
+                </div>
+                <h3>Bustabit / Crash Game</h3>
+                <p>
+                  Complete standalone crash-style game with an administrative
+                  management section.
+                </p>
+                <div class="project-tags">
+                  <span>Node.js</span><span>TypeScript</span
+                  ><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="gaming"
+              data-title="Plinko Game Admin Panel"
+            >
+              <div class="portfolio-art art-casino">
+                <span class="art-icon">●</span>
+                <span class="art-label">INTERACTIVE GAME</span>
+                <strong>PLINKO</strong>
+                <small>GAMEPLAY & ADMIN PANEL</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Standalone Game</span><span>Source Available</span>
+                </div>
+                <h3>Plinko Game</h3>
+                <p>
+                  Standalone Plinko-style game with a custom administrative
+                  section.
+                </p>
+                <div class="project-tags">
+                  <span>Node.js</span><span>TypeScript</span
+                  ><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <!-- WORDPRESS / SHOPIFY -->
+
+            <article
+              class="portfolio-item"
+              id="wordpress"
+              data-category="wordpress"
+              data-title="Medical Multi Theme WordPress Theme"
+            >
+              <div class="portfolio-art art-health">
+                <span class="art-icon">✚</span>
+                <span class="art-label">WORDPRESS THEME</span>
+                <strong>MEDICAL THEMES</strong>
+                <small>MULTI-THEME DESIGN</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>WordPress</span><span>Theme Product</span>
+                </div>
+                <h3>Medical Multi-Theme</h3>
+                <p>
+                  Medical website theme designed to support multiple healthcare
+                  website styles.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>Medical</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >View digital products →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="wordpress"
+              data-title="Medical Cannabis WordPress Theme"
+            >
+              <div class="portfolio-art art-health">
+                <span class="art-icon">✧</span>
+                <span class="art-label">WORDPRESS THEME</span>
+                <strong>MEDICAL CANNABIS</strong>
+                <small>INDUSTRY-SPECIFIC DESIGN</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>WordPress</span><span>Theme Product</span>
+                </div>
+                <h3>Medical Cannabis Theme</h3>
+                <p>
+                  WordPress theme designed for medical cannabis-related
+                  businesses.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>Theme</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >View digital products →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="wordpress"
+              data-title="Vape Shop WordPress Theme"
+            >
+              <div class="portfolio-art art-website">
+                <span class="art-icon">◇</span>
+                <span class="art-label">WORDPRESS THEME</span>
+                <strong>VAPE SHOP</strong>
+                <small>RETAIL THEME</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>WordPress</span><span>Theme Product</span>
+                </div>
+                <h3>Vape Shop Theme</h3>
+                <p>
+                  WordPress website theme designed for vape retail businesses.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>Retail</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >View digital products →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="wordpress"
+              data-title="National Doctor Directory WordPress"
+            >
+              <div class="portfolio-art art-health">
+                <span class="art-icon">⌖</span>
+                <span class="art-label">HEALTHCARE DIRECTORY</span>
+                <strong>DOCTOR DIRECTORY</strong>
+                <small>LOCATION-BASED DISCOVERY</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>WordPress</span><span>Custom Platform</span>
+                </div>
+                <h3>National Doctor Directory</h3>
+                <p>
+                  Location-based doctor directory designed to help patients
+                  discover healthcare providers.
+                </p>
+                <div class="project-tags">
+                  <span>WordPress</span><span>Directory</span
+                  ><span>Location Search</span>
+                </div>
+                <span class="project-availability"
+                  >Project details available upon request</span
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="wordpress"
+              data-title="Custom Shopify Themes Four Exclusive Themes"
+            >
+              <div class="portfolio-art art-market">
+                <span class="art-icon">▧</span>
+                <span class="art-label">SHOPIFY DEVELOPMENT</span>
+                <strong>SHOPIFY THEMES</strong>
+                <small>CUSTOM STORE EXPERIENCES</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Shopify</span><span>4 Exclusive Themes</span>
+                </div>
+                <h3>Custom Shopify Themes</h3>
+                <p>
+                  Four custom Shopify themes created for exclusive store
+                  experiences.
+                </p>
+                <div class="project-tags">
+                  <span>Shopify</span><span>Liquid</span
+                  ><span>Custom Design</span>
+                </div>
+                <span class="project-availability"
+                  >Demo access by request · Source not offered as a
+                  download</span
+                >
+              </div>
+            </article>
+
+            <!-- SOCIAL NETWORK CLONES -->
+
+            <article
+              class="portfolio-item"
+              data-category="marketplaces"
+              data-title="Craigslist Clone PHP Classifieds"
+            >
+              <div class="portfolio-art art-market">
+                <span class="art-icon">▤</span>
+                <span class="art-label">CLASSIFIEDS PLATFORM</span>
+                <strong>CLASSIFIEDS</strong>
+                <small>LOCAL LISTINGS</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Web Application</span><span>Source Available</span>
+                </div>
+                <h3>Craigslist-Style Classifieds</h3>
+                <p>
+                  PHP-based classified listings website inspired by local
+                  buy-and-sell platforms.
+                </p>
+                <div class="project-tags">
+                  <span>PHP</span><span>HTML</span><span>JavaScript</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+
+            <article
+              class="portfolio-item"
+              data-category="marketplaces"
+              data-title="Facebook Clone PHP Social Network"
+            >
+              <div class="portfolio-art art-market">
+                <span class="art-icon">◎</span>
+                <span class="art-label">SOCIAL NETWORK</span>
+                <strong>SOCIAL PLATFORM</strong>
+                <small>COMMUNITY & CONNECTION</small>
+              </div>
+              <div class="portfolio-card-content">
+                <div class="project-meta">
+                  <span>Web Application</span><span>Custom Project</span>
+                </div>
+                <h3>Facebook-Style Social Network</h3>
+                <p>
+                  PHP-based social network project inspired by social profile
+                  and community platforms.
+                </p>
+                <div class="project-tags">
+                  <span>PHP</span><span>Social Networking</span>
+                </div>
+                <a href="/templates.html" class="text-link"
+                  >Product information →</a
+                >
+              </div>
+            </article>
+          </div>
+
+          <div class="portfolio-empty" id="portfolio-empty" hidden>
+            <h3>No matching projects found.</h3>
+            <p>Try another search term or category.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section portfolio-cta">
+        <div class="container">
+          <div class="store-promo">
+            <div class="store-promo-copy">
+              <span class="eyebrow">HAVE A PROJECT IN MIND?</span>
+              <h2>
+                Let's build something
+                <span class="gradient-text">together.</span>
+              </h2>
+              <p>
+                Have an idea for a website, application, or custom software?
+                Let's talk about what you need.
+              </p>
+              <a href="/#contact" class="btn btn-primary">Start a Project →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="/" class="brand">
+          <span class="brand-mark">&lt;/&gt;</span>
+          <span>Corning<span class="brand-accent">Code</span></span>
+        </a>
+
+        <p>Custom websites, software, and digital solutions.</p>
+
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/work.html">Portfolio</a>
+          <a href="/pricing.html">Pricing</a>
+          <a href="/templates.html">Digital Store</a>
+          <a href="/#services">Services</a>
+          <a href="/#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+          © <span id="year" data-current-year></span> CorningCode. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="/script.js" defer></script>
+    <script src="/project.js" defer></script>
+    <script src="/portfolio.js" defer></script>
+  </body>
+</html>
