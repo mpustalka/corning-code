@@ -1,0 +1,402 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Explore CorningCode digital products, website templates, software, demos, and custom development options.">
+
+  <title>Product Details | CorningCode</title>
+
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/portfolio.css">
+
+  <style>
+    .product-page {
+      padding: 65px 0 90px;
+    }
+
+    .product-breadcrumbs {
+      margin-bottom: 28px;
+      color: var(--portfolio-muted);
+      font-size: .88rem;
+    }
+
+    .product-breadcrumbs a {
+      color: var(--portfolio-cyan);
+      text-decoration: none;
+    }
+
+    .product-detail-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 45px;
+      align-items: start;
+    }
+
+    .product-main-preview {
+      overflow: hidden;
+      border: 1px solid var(--portfolio-border);
+      border-radius: 18px;
+      background: var(--portfolio-surface);
+    }
+
+    .product-main-preview img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .product-preview-placeholder {
+      display: grid;
+      min-height: 390px;
+      place-items: center;
+      padding: 35px;
+      color: white;
+      text-align: center;
+      background:
+        radial-gradient(circle at 75% 20%, rgba(85,214,255,.25), transparent 45%),
+        linear-gradient(135deg, #142b48, #10172d);
+    }
+
+    .product-preview-placeholder h2 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      letter-spacing: -.05em;
+    }
+
+    .product-detail-info h1 {
+      margin: 12px 0;
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      line-height: 1.08;
+      letter-spacing: -.05em;
+    }
+
+    .product-detail-info > p {
+      color: var(--portfolio-muted);
+      line-height: 1.8;
+    }
+
+    .product-status {
+      display: inline-flex;
+      padding: 7px 12px;
+      border: 1px solid var(--portfolio-border);
+      border-radius: 30px;
+      color: var(--portfolio-cyan);
+      font-size: .8rem;
+      font-weight: 700;
+    }
+
+    .product-detail-price {
+      margin: 25px 0;
+      color: var(--portfolio-cyan);
+      font-size: 2rem;
+      font-weight: 800;
+    }
+
+    .product-action-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 25px 0;
+    }
+
+    .product-action-buttons a[hidden] {
+      display: none;
+    }
+
+    .product-features {
+      display: grid;
+      gap: 13px;
+      margin: 25px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .product-features li {
+      display: flex;
+      gap: 11px;
+      color: var(--portfolio-muted);
+      line-height: 1.6;
+    }
+
+    .product-features li::before {
+      content: "✓";
+      color: var(--portfolio-cyan);
+      font-weight: 900;
+    }
+
+    .product-detail-note {
+      margin-top: 25px;
+      padding: 18px;
+      border: 1px solid var(--portfolio-border);
+      border-radius: 12px;
+      color: var(--portfolio-muted);
+      background: var(--portfolio-surface);
+      font-size: .87rem;
+      line-height: 1.7;
+    }
+
+    .product-extra-section {
+      margin-top: 75px;
+    }
+
+    .product-extra-section h2 {
+      font-size: 2rem;
+      letter-spacing: -.04em;
+    }
+
+    .product-extra-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .product-extra-card {
+      padding: 23px;
+      border: 1px solid var(--portfolio-border);
+      border-radius: 15px;
+      background: var(--portfolio-surface);
+    }
+
+    .product-extra-card h3 {
+      margin-top: 0;
+    }
+
+    .product-extra-card p {
+      color: var(--portfolio-muted);
+      font-size: .9rem;
+      line-height: 1.7;
+    }
+
+    .product-technologies {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 20px 0;
+    }
+
+    .product-tech-tag {
+      padding: 7px 11px;
+      border: 1px solid var(--portfolio-border);
+      border-radius: 7px;
+      color: var(--portfolio-muted);
+      font-size: .8rem;
+    }
+
+    .product-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .product-gallery img {
+      display: block;
+      width: 100%;
+      border: 1px solid var(--portfolio-border);
+      border-radius: 12px;
+    }
+
+    .product-not-found {
+      padding: 65px 20px;
+      text-align: center;
+    }
+
+    .product-not-found[hidden],
+    .product-detail-grid[hidden] {
+      display: none;
+    }
+
+    @media (max-width: 800px) {
+      .product-detail-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .product-extra-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .product-gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">
+        <span class="brand-mark">C</span>
+        <span>Corning<span class="brand-accent">Code</span></span>
+      </a>
+
+      <nav class="nav" data-navigation>
+        <a href="/">Home</a>
+        <a href="/#services">Services</a>
+        <a href="/work.html">Our Work</a>
+        <a href="/templates.html">Digital Store</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="product-page">
+    <div class="container">
+
+      <div class="product-breadcrumbs">
+        <a href="/templates.html">Digital Store</a>
+        / <span id="product-breadcrumb-name">Product Details</span>
+      </div>
+
+      <div class="product-not-found" id="product-not-found" hidden>
+        <span class="eyebrow">Product unavailable</span>
+        <h1>We couldn't find that product.</h1>
+        <p>Please return to the digital store and choose a product.</p>
+        <a href="/templates.html" class="btn btn-primary">
+          Browse Products
+        </a>
+      </div>
+
+      <div class="product-detail-grid" id="product-detail" hidden>
+
+        <div>
+          <div class="product-main-preview" id="product-main-preview">
+            <div class="product-preview-placeholder">
+              <div>
+                <span class="eyebrow">CorningCode Digital Products</span>
+                <h2 id="preview-title">Product Preview</h2>
+                <p>Preview images coming soon.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-gallery" id="product-gallery"></div>
+
+          <section class="product-extra-section">
+            <h2>What's included?</h2>
+
+            <div class="product-extra-grid">
+              <article class="product-extra-card">
+                <h3>Product Files</h3>
+                <p id="included-files">
+                  Included files and deliverables depend on the selected product.
+                </p>
+              </article>
+
+              <article class="product-extra-card">
+                <h3>Responsive Design</h3>
+                <p>
+                  Website products are designed with modern screen sizes
+                  and responsive layouts in mind.
+                </p>
+              </article>
+
+              <article class="product-extra-card">
+                <h3>Support & Setup</h3>
+                <p>
+                  Setup assistance and customization may be available
+                  separately depending on the product.
+                </p>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <div class="product-detail-info">
+
+          <span class="eyebrow" id="product-category">
+            Digital Product
+          </span>
+
+          <h1 id="product-name">Loading product...</h1>
+
+          <span class="product-status" id="product-status">
+            Available
+          </span>
+
+          <p id="product-description"></p>
+
+          <div class="product-detail-price" id="product-price">
+            Request pricing
+          </div>
+
+          <div class="product-technologies" id="product-technologies"></div>
+
+          <div class="product-action-buttons">
+            <a
+              href="#"
+              class="btn btn-primary"
+              id="product-demo"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+            >
+              View Live Demo
+            </a>
+
+            <a
+              href="#"
+              class="btn btn-secondary"
+              id="product-inquiry"
+            >
+              Request Information
+            </a>
+          </div>
+
+          <h3>Product details</h3>
+
+          <ul class="product-features" id="product-features">
+          </ul>
+
+          <div class="product-detail-note">
+            <strong>Before purchasing:</strong>
+            Product availability, included files, licensing, and compatibility
+            vary by product. Contact CorningCode to confirm the deliverables
+            and pricing before placing an order.
+
+            <br><br>
+
+            Online checkout and automatic downloads are not yet connected.
+            No payment will be collected through this page.
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">C</span>
+        <span>Corning<span class="brand-accent">Code</span></span>
+      </a>
+
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/work.html">Portfolio</a>
+        <a href="/templates.html">Templates</a>
+        <a href="/#contact">Contact</a>
+      </div>
+
+      <p class="copyright">
+        © <span data-current-year></span> CorningCode.
+        All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+  <script src="/products.js" defer></script>
+  <script src="/product.js" defer></script>
+
+</body>
+</html>
+

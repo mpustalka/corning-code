@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Get an affordable website or custom software quote from CorningCode. Website design, e-commerce, applications, integrations, and automation.">
+
+  <title>Contact & Get a Quote | CorningCode</title>
+
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/portfolio.css">
+
+  <style>
+    .contact-hero {
+      padding: 100px 0 65px;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(85,214,255,.13), transparent 40%),
+        radial-gradient(circle at 10% 80%, rgba(167,139,250,.10), transparent 40%);
+    }
+
+    .contact-hero h1 {
+      max-width: 850px;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 1.08;
+      letter-spacing: -.055em;
+    }
+
+    .contact-hero p {
+      max-width: 680px;
+      color: var(--portfolio-muted);
+      font-size: 1.08rem;
+      line-height: 1.8;
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 35px;
+      align-items: start;
+      padding: 65px 0 85px;
+    }
+
+    .contact-sidebar,
+    .contact-form-card {
+      padding: 30px;
+      border: 1px solid var(--portfolio-border);
+      border-radius: 18px;
+      background: var(--portfolio-surface);
+    }
+
+    .contact-sidebar h2,
+    .contact-form-card h2 {
+      margin-top: 0;
+      font-size: 1.65rem;
+    }
+
+    .contact-sidebar p {
+      color: var(--portfolio-muted);
+      line-height: 1.8;
+    }
+
+    .contact-benefit {
+      display: flex;
+      gap: 13px;
+      margin: 25px 0;
+      align-items: flex-start;
+    }
+
+    .contact-benefit-icon {
+      display: grid;
+      flex: 0 0 40px;
+      height: 40px;
+      place-items: center;
+      border: 1px solid var(--portfolio-border);
+      border-radius: 11px;
+      color: var(--portfolio-cyan);
+      background: rgba(85,214,255,.08);
+    }
+
+    .contact-benefit strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .contact-benefit span {
+      color: var(--portfolio-muted);
+      font-size: .87rem;
+      line-height: 1.6;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 19px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-field {
+      display: grid;
+      gap: 8px;
+    }
+
+    .form-field label {
+      color: var(--portfolio-text);
+      font-size: .88rem;
+      font-weight: 700;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 13px 14px;
+      border: 1px solid var(--portfolio-border);
+      border-radius: 10px;
+      outline: none;
+      color: var(--portfolio-text);
+      background: #0b1423;
+      font: inherit;
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      border-color: var(--portfolio-cyan);
+      box-shadow: 0 0 0 3px rgba(85,214,255,.09);
+    }
+
+    .form-field textarea {
+      min-height: 145px;
+      resize: vertical;
+    }
+
+    .form-field select option {
+      color: var(--portfolio-text);
+      background: #0b1423;
+    }
+
+    .form-field input::placeholder,
+    .form-field textarea::placeholder {
+      color: #74839a;
+    }
+
+    .form-note {
+      color: var(--portfolio-muted);
+      font-size: .8rem;
+      line-height: 1.6;
+    }
+
+    .pricing-section {
+      padding: 75px 0;
+      background: rgba(255,255,255,.015);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .pricing-card {
+      display: flex;
+      flex-direction: column;
+      padding: 25px;
+      border: 1px solid var(--portfolio-border);
+      border-radius: 17px;
+      background: var(--portfolio-surface);
+    }
+
+    .pricing-card.featured {
+      border-color: rgba(85,214,255,.55);
+      background:
+        radial-gradient(circle at 90% 0%, rgba(85,214,255,.11), transparent 45%),
+        var(--portfolio-surface);
+    }
+
+    .pricing-card h3 {
+      margin: 0 0 10px;
+    }
+
+    .pricing-card .price {
+      margin: 8px 0 15px;
+      color: var(--portfolio-cyan);
+      font-size: 2rem;
+      font-weight: 800;
+    }
+
+    .pricing-card p,
+    .pricing-card li {
+      color: var(--portfolio-muted);
+      font-size: .88rem;
+      line-height: 1.7;
+    }
+
+    .pricing-card ul {
+      padding-left: 19px;
+      margin-bottom: 24px;
+    }
+
+    .pricing-card .btn {
+      margin-top: auto;
+      text-align: center;
+    }
+
+    .pricing-disclaimer {
+      max-width: 800px;
+      margin: 30px auto 0;
+      color: var(--portfolio-muted);
+      font-size: .85rem;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    @media (max-width: 850px) {
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .form-row,
+      .pricing-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-sidebar,
+      .contact-form-card {
+        padding: 21px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="brand">
+        <span class="brand-mark">C</span>
+        <span>Corning<span class="brand-accent">Code</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/work.html">Our Work</a>
+        <a href="/templates.html">Templates</a>
+        <a href="/#services">Services</a>
+        <a href="/contact.html">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="contact-hero">
+      <div class="container">
+        <span class="eyebrow">Let's build something</span>
+
+        <h1>
+          Your next big idea starts with
+          <span class="gradient-text">a conversation.</span>
+        </h1>
+
+        <p>
+          Need a professional website, custom application, online store,
+          or something more specialized? Tell us what you're looking for.
+          We'll work with your goals and budget to find the right solution.
+        </p>
+
+        <a href="#project-form" class="btn btn-primary">
+          Tell Us About Your Project
+        </a>
+      </div>
+    </section>
+
+    <section class="container contact-layout" id="project-form">
+
+      <aside class="contact-sidebar">
+        <span class="eyebrow">Why CorningCode?</span>
+
+        <h2>Professional development without the agency price tag.</h2>
+
+        <p>
+          We believe small businesses deserve professional technology
+          without having to spend a fortune.
+        </p>
+
+        <div class="contact-benefit">
+          <div class="contact-benefit-icon">✦</div>
+          <div>
+            <strong>Affordable options</strong>
+            <span>Practical solutions designed around your budget.</span>
+          </div>
+        </div>
+
+        <div class="contact-benefit">
+          <div class="contact-benefit-icon">⌘</div>
+          <div>
+            <strong>Custom development</strong>
+            <span>Not just templates. We can build software and systems.</span>
+          </div>
+        </div>
+
+        <div class="contact-benefit">
+          <div class="contact-benefit-icon">↗</div>
+          <div>
+            <strong>Room to grow</strong>
+            <span>Build something that can expand with your business.</span>
+          </div>
+        </div>
+
+        <div class="contact-benefit">
+          <div class="contact-benefit-icon">♡</div>
+          <div>
+            <strong>Personal communication</strong>
+            <span>Talk directly about your project and what you need.</span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="contact-form-card">
+        <span class="eyebrow">Project inquiry</span>
+        <h2>Tell us about your project</h2>
+
+        <p style="color:var(--portfolio-muted);line-height:1.7;">
+          Fill out the form below. You don't need to know all the technical
+          details. Just tell us what you're trying to accomplish.
+        </p>
+
+        <form
+          class="contact-form"
+          name="project-inquiry"
+          method="POST"
+          action="/thank-you.html"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+        >
+
+          <input type="hidden" name="form-name" value="project-inquiry">
+
+          <p hidden>
+            <label>
+              Do not fill this out:
+              <input name="bot-field">
+            </label>
+          </p>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Your name *</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="business">Business name</label>
+              <input
+                type="text"
+                id="business"
+                name="business"
+                placeholder="Business name (optional)"
+              >
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="email">Email address *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              >
+            </div>
+
+            <div class="form-field">
+              <label for="phone">Phone number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Optional"
+              >
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="service">What do you need? *</label>
+
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option value="One-page website">One-page website</option>
+              <option value="Small-business website">Small-business website</option>
+              <option value="Growth website">Growth website</option>
+              <option value="E-commerce website">E-commerce website</option>
+              <option value="Custom web application">Custom web application</option>
+              <option value="Mobile application">Mobile application</option>
+              <option value="Software integration">Software integration</option>
+              <option value="AI automation">AI automation</option>
+              <option value="Website redesign">Website redesign</option>
+              <option value="Website maintenance">Website maintenance</option>
+              <option value="Something else">Something else</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="budget">Approximate budget</label>
+
+              <select id="budget" name="budget">
+                <option value="">Not sure yet</option>
+                <option value="Under $500">Under $500</option>
+                <option value="$500-$1,000">$500 – $1,000</option>
+                <option value="$1,000-$2,000">$1,000 – $2,000</option>
+                <option value="$2,000-$5,000">$2,000 – $5,000</option>
+                <option value="$5,000-$10,000">$5,000 – $10,000</option>
+                <option value="$10,000+">$10,000+</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="timeline">When do you need it?</label>
+
+              <select id="timeline" name="timeline">
+                <option value="">Flexible</option>
+                <option value="ASAP">As soon as possible</option>
+                <option value="Within 2 weeks">Within 2 weeks</option>
+                <option value="Within a month">Within a month</option>
+                <option value="1-3 months">1–3 months</option>
+                <option value="Just researching">Just researching</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="details">Tell us about your project *</label>
+
+            <textarea
+              id="details"
+              name="details"
+              placeholder="What are you looking to build? Do you have an existing website? Are there any features you need?"
+              required
+            ></textarea>
+          </div>
+
+          <p class="form-note">
+            Submitting this form does not obligate you to purchase anything.
+            We'll review your request and discuss the project with you.
+          </p>
+
+          <button type="submit" class="btn btn-primary">
+            Submit Project Inquiry
+          </button>
+
+        </form>
+      </div>
+
+    </section>
+
+    <section class="pricing-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">Straightforward pricing</span>
+          <h2>Quality websites at reasonable prices.</h2>
+          <p>
+            These are starting prices. Your final quote depends on the
+            features, content, integrations, and complexity of your project.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+
+          <article class="pricing-card">
+            <h3>Starter Website</h3>
+            <div class="price">$495</div>
+            <p>Perfect for a simple professional online presence.</p>
+            <ul>
+              <li>One-page website</li>
+              <li>Mobile-friendly layout</li>
+              <li>Business information</li>
+              <li>Contact section</li>
+            </ul>
+            <a href="#project-form" class="btn btn-secondary">Get Started</a>
+          </article>
+
+          <article class="pricing-card featured">
+            <span class="eyebrow">Popular choice</span>
+            <h3>Small Business</h3>
+            <div class="price">$895</div>
+            <p>A complete website for a growing local business.</p>
+            <ul>
+              <li>Up to 5 pages</li>
+              <li>Responsive design</li>
+              <li>Services and about pages</li>
+              <li>Contact form</li>
+              <li>Professional styling</li>
+            </ul>
+            <a href="#project-form" class="btn btn-primary">Get Started</a>
+          </article>
+
+          <article class="pricing-card">
+            <h3>Growth Website</h3>
+            <div class="price">$1,450</div>
+            <p>More room for content, features, and customization.</p>
+            <ul>
+              <li>Up to 8 pages</li>
+              <li>Custom page layouts</li>
+              <li>Expanded functionality</li>
+              <li>Responsive design</li>
+            </ul>
+            <a href="#project-form" class="btn btn-secondary">Get Started</a>
+          </article>
+
+          <article class="pricing-card">
+            <h3>E-commerce</h3>
+            <div class="price">$1,750+</div>
+            <p>Start selling products and services online.</p>
+            <ul>
+              <li>Online storefront</li>
+              <li>Product pages</li>
+              <li>Shopping cart</li>
+              <li>Checkout integration</li>
+            </ul>
+            <a href="#project-form" class="btn btn-secondary">Get a Quote</a>
+          </article>
+
+          <article class="pricing-card">
+            <h3>Custom Software</h3>
+            <div class="price">Custom</div>
+            <p>Applications and business systems built around your needs.</p>
+            <ul>
+              <li>Custom web applications</li>
+              <li>Business dashboards</li>
+              <li>Database systems</li>
+              <li>Third-party integrations</li>
+            </ul>
+            <a href="#project-form" class="btn btn-secondary">Discuss Your Idea</a>
+          </article>
+
+          <article class="pricing-card">
+            <h3>Maintenance</h3>
+            <div class="price">$49/mo</div>
+            <p>Basic ongoing website maintenance.</p>
+            <ul>
+              <li>Basic maintenance</li>
+              <li>Routine updates</li>
+              <li>Website upkeep</li>
+            </ul>
+            <a href="#project-form" class="btn btn-secondary">Ask About Maintenance</a>
+          </article>
+
+        </div>
+
+        <p class="pricing-disclaimer">
+          Prices are starting estimates, not guaranteed final quotes.
+          Hosting, domains, premium services, extensive copywriting,
+          and additional functionality may cost extra. Custom projects
+          are quoted individually.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <a href="/" class="brand">
+        <span class="brand-mark">C</span>
+        <span>Corning<span class="brand-accent">Code</span></span>
+      </a>
+
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/work.html">Portfolio</a>
+        <a href="/templates.html">Templates</a>
+        <a href="/contact.html">Contact</a>
+      </div>
+
+      <p class="copyright">
+        © <span data-current-year></span> CorningCode.
+        All rights reserved.
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+
+</body>
+</html>
